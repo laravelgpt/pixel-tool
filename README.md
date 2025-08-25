@@ -1,1 +1,1 @@
-# pixel-tool
+# pixel-tool for education
