@@ -1,0 +1,6 @@
+import base64
+
+encoded_str = "2LTYsdmD2Kkg2YPZhtiyINin2YTYtdit2LHYp9ihINin2YTYtdmG2KfYudmK2KkBL9i02LHZg9ipINmD2YbYsiDYp9mE2LXYrdix2KfYoSDYp9mE2LXZhtin2LnZitipAg8zMTA4MjE0ODYxMDAwMDMDFDIwMjQtMTItMDhUMTM6NTY6NDdaBAgzNTI0MC4wMAUEMC4wMA=="
+decoded_bytes = base64.b64decode(encoded_str)
+decoded_str = decoded_bytes.decode(errors="ignore")
+print(decoded_str)
